@@ -1,0 +1,1512 @@
+{
+  "source": {
+    "name": "modern-web-guidance",
+    "version": "1.0.3",
+    "skillVersion": "2026_11_26-0b45137d",
+    "url": "https://github.com/GoogleChrome/modern-web-guidance"
+  },
+  "generated": {
+    "guides": 214,
+    "categories": 17
+  },
+  "guides": [
+    {
+      "id": "accessibility",
+      "category": "accessibility",
+      "path": "accessibility/accessibility.md",
+      "title": "Accessibility Coding Guidelines",
+      "summary": "This guide provides actionable DOs and DON'Ts for AI coding agents to ensure web applications are accessible to all users, including those using assistive technologies."
+    },
+    {
+      "id": "accessible-error-announcement",
+      "category": "accessibility",
+      "path": "accessibility/accessible-error-announcement.md",
+      "title": "Accessible Error Announcement",
+      "summary": "Synchronize programmatic accessibility states (like aria-invalid) with the visual :user-invalid state to ensure screen reader users receive error feedback only after interaction, mirroring the…"
+    },
+    {
+      "id": "accessible-generated-content",
+      "category": "accessibility",
+      "path": "accessibility/accessible-generated-content.md",
+      "title": "Accessible generated content",
+      "summary": "Use CSS generated content (::before/::after) in ways that stay accessible, including alternative text for decorative content."
+    },
+    {
+      "id": "respect-os-text-scale",
+      "category": "accessibility",
+      "path": "accessibility/respect-os-text-scale.md",
+      "title": "Respect Operating System Text Scale",
+      "summary": "Respect the operating system's text scale preference for a page so font sizes, layout, and rem-based measurements follow the user's accessibility settings."
+    },
+    {
+      "id": "language-detection",
+      "category": "built-in-ai",
+      "path": "built-in-ai/language-detection.md",
+      "title": "Language Detection",
+      "summary": "Detect the language of user-generated content or already present site content."
+    },
+    {
+      "id": "language-model",
+      "category": "built-in-ai",
+      "path": "built-in-ai/language-model.md",
+      "title": "Language Model",
+      "summary": "Run on-device natural language inference in the browser using the Prompt API, with streaming output, structured JSON responses, and multi-turn session management."
+    },
+    {
+      "id": "prompt-api",
+      "category": "built-in-ai",
+      "path": "built-in-ai/prompt-api.md",
+      "title": "Language Model",
+      "summary": "The Prompt API allows developers to run natural language processing tasks directly in the browser using Gemini Nano. This built-in AI approach ensures user privacy, reduces server costs, and enables…"
+    },
+    {
+      "id": "summarizer",
+      "category": "built-in-ai",
+      "path": "built-in-ai/summarizer.md",
+      "title": "Summarizer",
+      "summary": "Summarize text content using the on-device Summarizer API."
+    },
+    {
+      "id": "translator",
+      "category": "built-in-ai",
+      "path": "built-in-ai/translator.md",
+      "title": "Translator",
+      "summary": "Translate text between languages using the on-device Translator API."
+    },
+    {
+      "id": "animate-to-intrinsic-sizes",
+      "category": "css",
+      "path": "css/animate-to-intrinsic-sizes.md",
+      "title": "Animate to Intrinsic Sizes",
+      "summary": "Smoothly animate interactive components (like accordions, menus, and expanding cards) to and from their natural dimensions."
+    },
+    {
+      "id": "atrule-support-conditionals",
+      "category": "css",
+      "path": "css/atrule-support-conditionals.md",
+      "title": "Conditionally Apply CSS Based on At-Rule Support",
+      "summary": "Conditionally apply certain CSS rules or declarations only if a certain at-rule is supported by the browser."
+    },
+    {
+      "id": "calculate-with-intrinsic-sizes",
+      "category": "css",
+      "path": "css/calculate-with-intrinsic-sizes.md",
+      "title": "Calculate With Intrinsic Sizes",
+      "summary": "Calculate the size of an element based on its intrinsic size, while ensuring it fits within given design constraints."
+    },
+    {
+      "id": "child-state-based-styling",
+      "category": "css",
+      "path": "css/child-state-based-styling.md",
+      "title": "Child State Based Styling",
+      "summary": "Build a component that changes its styling based on the state of one of its child elements. For example, a component that renders in light or dark mode based on whether a theme toggle is checked (or…"
+    },
+    {
+      "id": "content-based-styling",
+      "category": "css",
+      "path": "css/content-based-styling.md",
+      "title": "Content Based Styling",
+      "summary": "Build a component that changes its layout based on whether it contains specific child elements (or not). For example, if the component contains an image, use a multi-column layout, otherwise default…"
+    },
+    {
+      "id": "css-layout",
+      "category": "css",
+      "path": "css/css-layout.md",
+      "title": "CSS Layouts and Responsive Design",
+      "summary": "Modern CSS layouts such as flexbox, grid, subgrid, container queries, anchor positioning, and intrinsic sizing. Use this skill when architecting responsive UI components or page layouts."
+    },
+    {
+      "id": "css",
+      "category": "css",
+      "path": "css/css.md",
+      "title": "CSS: Modern Architecture",
+      "summary": "Action-oriented guidelines for modern CSS architecture, including the cascade, selectors, scoping, nesting, and design tokens. Use this guide when authoring styles or managing design systems."
+    },
+    {
+      "id": "design-token-reactivity",
+      "category": "css",
+      "path": "css/design-token-reactivity.md",
+      "title": "Design Token Reactivity",
+      "summary": "Define higher-order design tokens, like density modes (compact, comfortable, spacious) or themes and have descendant components react to changes directly and in component-appropriate ways."
+    },
+    {
+      "id": "dynamic-sibling-styling",
+      "category": "css",
+      "path": "css/dynamic-sibling-styling.md",
+      "title": "Styling siblings based on count and index",
+      "summary": "Create dynamic visual spectrums or layout arrangements that automatically adapt to the number of elements in a group."
+    },
+    {
+      "id": "fluid-scaling",
+      "category": "css",
+      "path": "css/fluid-scaling.md",
+      "title": "Fluid Scaling",
+      "summary": "Scale items like font size, spacing, and media sizes smoothly based on the parent container's size rather than using fixed breakpoints"
+    },
+    {
+      "id": "individual-transform-properties",
+      "category": "css",
+      "path": "css/individual-transform-properties.md",
+      "title": "Individual Transform Properties",
+      "summary": "Animate or override individual CSS transform properties (e.g. translate, rotate, scale) independently of other transform properties on a single element."
+    },
+    {
+      "id": "overflow-clipping-control",
+      "category": "css",
+      "path": "css/overflow-clipping-control.md",
+      "title": "Overflow Clipping Control",
+      "summary": "Adjust the visible clipping boundary of an element to align with the content edge, padding edge, or border edge—or a specified offset from any of these—offering finer-grained control over how…"
+    },
+    {
+      "id": "reduce-style-repetition",
+      "category": "css",
+      "path": "css/reduce-style-repetition.md",
+      "title": "Reduce Style Repetition with CSS Functions",
+      "summary": "Reduce excessive style repetition by encapsulating complex or dynamic styling logic into reusable functions (such as a function that computes a gradient based on a set of input parameters)."
+    },
+    {
+      "id": "responsive-design",
+      "category": "css",
+      "path": "css/responsive-design.md",
+      "title": "Responsive design",
+      "summary": "Build UI that adapts to container and viewport size, including container queries, dynamic viewport units, aspect ratios, and responsive typography."
+    },
+    {
+      "id": "selector-atrule-combinations",
+      "category": "css",
+      "path": "css/selector-atrule-combinations.md",
+      "title": "Selector & @-rule Combinations",
+      "summary": "Target elements based on the intersection or union of selectors and conditional @-rules while minimizing repetition."
+    },
+    {
+      "id": "size-aware-styling",
+      "category": "css",
+      "path": "css/size-aware-styling.md",
+      "title": "Size Aware Styling",
+      "summary": "Build a component whose styles can be conditionally dependent on its own width or height, rather than the width or height of the viewport. For example a card component that can change its layouts…"
+    },
+    {
+      "id": "style-parent-with-has",
+      "category": "css",
+      "path": "css/style-parent-with-has.md",
+      "title": "Style a Form Group When a Field Is Invalid with :has()",
+      "summary": "Style parent elements of a form field (e.g. labels or fieldsets) when the field is invalid."
+    },
+    {
+      "id": "usage-aware-component-variations",
+      "category": "css",
+      "path": "css/usage-aware-component-variations.md",
+      "title": "Semantic Component Adaptation",
+      "summary": "Build components that adapt visual logic based on semantic context using CSS container style queries."
+    },
+    {
+      "id": "animated-select-picker",
+      "category": "forms",
+      "path": "forms/animated-select-picker.md",
+      "title": "Animated Select Picker",
+      "summary": "Create a custom select component whose dropdown is animated. For example, the menu fades or slides into view, or the options animate upon selection."
+    },
+    {
+      "id": "autofill-address-form",
+      "category": "forms",
+      "path": "forms/autofill-address-form.md",
+      "title": "Build an address form that follows best practice",
+      "summary": "Build an address form with correct autocomplete attributes and autofill support."
+    },
+    {
+      "id": "autofill-highlight-inputs",
+      "category": "forms",
+      "path": "forms/autofill-highlight-inputs.md",
+      "title": "Customize the styling of autofilled form fields",
+      "summary": "Customize the styling of form fields that have been autofilled and not edited by the user"
+    },
+    {
+      "id": "autofill-payment-form",
+      "category": "forms",
+      "path": "forms/autofill-payment-form.md",
+      "title": "Build a payment form that follows best practice",
+      "summary": "Build a payment form that collects card details with correct autocomplete values and autofill support."
+    },
+    {
+      "id": "autofill-sign-in-form",
+      "category": "forms",
+      "path": "forms/autofill-sign-in-form.md",
+      "title": "Build a sign-in form that follows best practice",
+      "summary": "Build a sign-in form with correct autocomplete values and autofill support."
+    },
+    {
+      "id": "autofill-sign-up-form",
+      "category": "forms",
+      "path": "forms/autofill-sign-up-form.md",
+      "title": "Build a sign-up form that follows best practice",
+      "summary": "Build a sign-up form with correct autocomplete values and autofill support."
+    },
+    {
+      "id": "brand-consistent-forms",
+      "category": "forms",
+      "path": "forms/brand-consistent-forms.md",
+      "title": "Brand-Consistent Forms",
+      "summary": "Match checkboxes, radio buttons, range sliders, and progress bars to your site's color palette without replacing them with custom components."
+    },
+    {
+      "id": "branded-select-styling",
+      "category": "forms",
+      "path": "forms/branded-select-styling.md",
+      "title": "Branded Select Styling",
+      "summary": "Create custom select elements whose button, picker, arrow icon, and checkmark all seamlessly match your brand or design system's typography, colors, spacing, and border treatments."
+    },
+    {
+      "id": "custom-select-picker-layouts",
+      "category": "forms",
+      "path": "forms/custom-select-picker-layouts.md",
+      "title": "Custom Select Picker Layouts",
+      "summary": "Create custom select pickers whose options are positioned in unique or interesting ways, rather than the traditional stacked list of options."
+    },
+    {
+      "id": "form-fields-automatically-fit-contents",
+      "category": "forms",
+      "path": "forms/form-fields-automatically-fit-contents.md",
+      "title": "Form Fields Automatically Fit Contents",
+      "summary": "Allow form fields to grow and shrink to fit the user input, e.g. as the user types or selects a different option. Apply maximum and minimum size limits to create dynamic and responsive form fields…"
+    },
+    {
+      "id": "forms",
+      "category": "forms",
+      "path": "forms/forms.md",
+      "title": "Forms",
+      "summary": "DO use the <form> element to wrap interactive controls for data collection."
+    },
+    {
+      "id": "ime-safe-enter-submit",
+      "category": "forms",
+      "path": "forms/ime-safe-enter-submit.md",
+      "title": "IME-safe enter-to-submit",
+      "summary": "Implement Enter-to-submit in textareas and single-line inputs (chat, search, inline rename) safely for IME (Input Method Editor) users to prevent submitting incomplete text."
+    },
+    {
+      "id": "required-field-feedback",
+      "category": "forms",
+      "path": "forms/required-field-feedback.md",
+      "title": "Required Field Feedback",
+      "summary": "Provide error message for required form fields that were skipped or left empty only after user interaction, to avoid preemptive errors and ensure feedback is timely and contextually relevant to the…"
+    },
+    {
+      "id": "rich-media-picker",
+      "category": "forms",
+      "path": "forms/rich-media-picker.md",
+      "title": "Rich Media Picker (Customizable Select)",
+      "summary": "Create a custom select component whose options can contain complex HTML formatting (e.g. images, icons, and other rich formatting) rather than just plain text."
+    },
+    {
+      "id": "select-menu-interaction",
+      "category": "forms",
+      "path": "forms/select-menu-interaction.md",
+      "title": "Select Menu Interaction",
+      "summary": "Validate that a non-default option has been chosen in a select menu only after the user has interacted with the control."
+    },
+    {
+      "id": "slider",
+      "category": "forms",
+      "path": "forms/slider.md",
+      "title": "Brand-Consistent Range Slider",
+      "summary": "Style a native range slider with custom track, thumb, fill, and focus states while preserving native functionality and accessibility."
+    },
+    {
+      "id": "sms-otp-form",
+      "category": "forms",
+      "path": "forms/sms-otp-form.md",
+      "title": "SMS OTP form verification",
+      "summary": "Verify user phone numbers and one-time passcodes delivered over SMS with automatic code extraction and accessible form input."
+    },
+    {
+      "id": "switch",
+      "category": "forms",
+      "path": "forms/switch.md",
+      "title": "Build Accessible Switch Controls",
+      "summary": "Build an accessible switch with the native HTML switch attribute, falling back to a styled checkbox when not supported."
+    },
+    {
+      "id": "validate-input-after-interaction",
+      "category": "forms",
+      "path": "forms/validate-input-after-interaction.md",
+      "title": "Validate Input After Interaction",
+      "summary": "Show form field validation feedback (e.g. password complexity or email format requirements) only after the user has finished their initial interaction, avoiding premature errors on page load or…"
+    },
+    {
+      "id": "accessible-web-components",
+      "category": "html",
+      "path": "html/accessible-web-components.md",
+      "title": "Accessible Web Components",
+      "summary": "Make custom elements accessible by default, setting roles and ARIA state via the ElementInternals ARIA mixin, managing focus with delegatesFocus, and keeping ARIA relationships within a single…"
+    },
+    {
+      "id": "custom-elements",
+      "category": "html",
+      "path": "html/custom-elements.md",
+      "title": "Custom Elements",
+      "summary": "Define, register, and manage the lifecycle of autonomous custom elements, covering constructor rules, lifecycle callbacks, upgrade timing, attribute/property reflection, and naming conventions."
+    },
+    {
+      "id": "form-associated-custom-elements",
+      "category": "html",
+      "path": "html/form-associated-custom-elements.md",
+      "title": "Form-Associated Custom Elements",
+      "summary": "Make a custom control participate natively in forms with formAssociated and ElementInternals, submitting its own value, integrating with constraint validation, and reacting to reset, disable, and…"
+    },
+    {
+      "id": "html",
+      "category": "html",
+      "path": "html/html.md",
+      "title": "HTML",
+      "summary": "DO use the standard HTML5 doctype <!DOCTYPE html> to prevent quirky rendering modes."
+    },
+    {
+      "id": "prerendering-custom-elements",
+      "category": "html",
+      "path": "html/prerendering-custom-elements.md",
+      "title": "Pre-rendering custom elements",
+      "summary": "Server-render a custom element, then hydrate it in place without re-rendering or a flash of unstyled content."
+    },
+    {
+      "id": "shadow-dom",
+      "category": "html",
+      "path": "html/shadow-dom.md",
+      "title": "Shadow DOM, Templates & Slots",
+      "summary": "Encapsulate a component's DOM and styles with Shadow DOM, construct the tree efficiently with HTML templates, and project consumer content with slots."
+    },
+    {
+      "id": "styling-web-components",
+      "category": "html",
+      "path": "html/styling-web-components.md",
+      "title": "Styling Web Components",
+      "summary": "Style across the shadow boundary with :host selectors, inherited and custom properties for theming, ::slotted and ::part, and cascade layers and container queries inside components."
+    },
+    {
+      "id": "web-components",
+      "category": "html",
+      "path": "html/web-components.md",
+      "title": "Web Components Orientation",
+      "summary": "Orientation and cross-cutting principles for authoring and using Web Components, covering Custom Elements, Shadow DOM, templates and slots, Declarative Shadow DOM, styling across the shadow…"
+    },
+    {
+      "id": "calculate-event-differentials",
+      "category": "js",
+      "path": "js/calculate-event-differentials.md",
+      "title": "Calculating Event Differentials and Formatting Durations with Temporal",
+      "summary": "Calculate elapsed or remaining time between dates and times, balance duration units, and format human-readable localized durations using Temporal.Duration and Intl.DurationFormat."
+    },
+    {
+      "id": "capture-location-agnostic-data",
+      "category": "js",
+      "path": "js/capture-location-agnostic-data.md",
+      "title": "Capturing Location-Agnostic Data and Partial Dates with Temporal",
+      "summary": "Model location-agnostic calendar dates, wall-clock times, partial dates (recurring birthdays, credit card expirations), and recurring monthly intervals without time zone drift using Temporal Plain…"
+    },
+    {
+      "id": "coordinate-global-events",
+      "category": "js",
+      "path": "js/coordinate-global-events.md",
+      "title": "Coordinating Global Events with Temporal",
+      "summary": "Schedule future meetings or events by explicitly binding them to a geographical IANA time zone so that event times remain accurate regardless of Daylight Saving Time (DST) transitions, \"skipped\" or…"
+    },
+    {
+      "id": "js",
+      "category": "js",
+      "path": "js/js.md",
+      "title": "JavaScript",
+      "summary": "Action-oriented guidelines for modern JavaScript and Web APIs, covering immutable data operations, deep cloning, collection grouping, asynchronous coordination, URL query parsing, binary text…"
+    },
+    {
+      "id": "sort-high-precision-timestamps",
+      "category": "js",
+      "path": "js/sort-high-precision-timestamps.md",
+      "title": "Sorting High-Precision Timestamps with Temporal.Instant",
+      "summary": "Parse, sort, and measure intervals between sub-millisecond or nanosecond ISO 8601 timestamps without Date truncation collisions using Temporal.Instant."
+    },
+    {
+      "id": "support-global-calendar-systems",
+      "category": "js",
+      "path": "js/support-global-calendar-systems.md",
+      "title": "Supporting Global Calendar Systems with Temporal",
+      "summary": "Display and calculate dates in non-Gregorian calendar systems (e.g., Islamic, Hebrew, or Chinese) accurately for international users."
+    },
+    {
+      "id": "batch-analytics-events",
+      "category": "performance",
+      "path": "performance/batch-analytics-events.md",
+      "title": "Debounce and batch multiple analytics events",
+      "summary": "Debounce and batch multiple analytics, telemetry, and Core Web Vitals events together in a single beacon to minimize network contention and reduce server load, while still delivering real-time…"
+    },
+    {
+      "id": "break-up-long-tasks",
+      "category": "performance",
+      "path": "performance/break-up-long-tasks.md",
+      "title": "Break Up Long Tasks",
+      "summary": "Break up heavy synchronous processing (complex computations and/or long loops) or DOM updates to improve Interaction to Next Paint (INP) responsiveness and let the browser handle user input and…"
+    },
+    {
+      "id": "calculate-total-foreground-time",
+      "category": "performance",
+      "path": "performance/calculate-total-foreground-time.md",
+      "title": "Calculate total foreground time",
+      "summary": "Calculate the total time a user actually spent viewing a page, excluding periods when the tab was in the background."
+    },
+    {
+      "id": "conditional-async-dependencies",
+      "category": "performance",
+      "path": "performance/conditional-async-dependencies.md",
+      "title": "Conditional Async Dependencies",
+      "summary": "Conditionally load or initialize async dependencies (such as importing polyfills for missing web features) without requiring complex orchestration across all of a page's script dependencies."
+    },
+    {
+      "id": "custom-ml-model-inference",
+      "category": "performance",
+      "path": "performance/custom-ml-model-inference.md",
+      "title": "Running custom machine learning models in the browser",
+      "summary": "Run custom machine learning models, such as classifiers, small vision or audio networks, or similarity scoring, directly in the browser on the user's device."
+    },
+    {
+      "id": "data-parallel-computation",
+      "category": "performance",
+      "path": "performance/data-parallel-computation.md",
+      "title": "Running parallel computations on the GPU",
+      "summary": "Speed up large data-parallel calculations, such as physics simulations, matrix math, or statistical models, on the user's device."
+    },
+    {
+      "id": "defer-rendering-heavy-content",
+      "category": "performance",
+      "path": "performance/defer-rendering-heavy-content.md",
+      "title": "Defer rendering heavy content",
+      "summary": "Reduce rendering times in content-heavy web pages (e.g. pages with long feeds, lots of articles, or complex dashboards), by deferring rendering for any content that is not immediately visible to the…"
+    },
+    {
+      "id": "defer-work-until-scroll-ends",
+      "category": "performance",
+      "path": "performance/defer-work-until-scroll-ends.md",
+      "title": "Defer Work Until Scroll Ends",
+      "summary": "Defer expensive operations like DOM updates, data fetching, analytics tracking, or layout recalculation until after scrolling completes to maintain smooth scroll performance."
+    },
+    {
+      "id": "deliver-optimized-decorative-images",
+      "category": "performance",
+      "path": "performance/deliver-optimized-decorative-images.md",
+      "title": "Deliver Optimized Decorative Images",
+      "summary": "Deliver optimized decorative images (such as backgrounds, UI icons, or complex masks) by simultaneously providing next-generation image formats (like AVIF or WebP) alongside multiple pixel densities…"
+    },
+    {
+      "id": "deprioritize-background-fetches",
+      "category": "performance",
+      "path": "performance/deprioritize-background-fetches.md",
+      "title": "Deprioritize background fetches",
+      "summary": "Deprioritize background data fetches made with the Fetch API to prevent network contention with user-initiated requests."
+    },
+    {
+      "id": "detect-initial-visibility-state",
+      "category": "performance",
+      "path": "performance/detect-initial-visibility-state.md",
+      "title": "Detect Initial Visibility State",
+      "summary": "Reliably determine whether a page was initially loaded in the background, even in cases where the script is loaded asynchronously after the user foregrounded the page."
+    },
+    {
+      "id": "efficient-background-processing",
+      "category": "performance",
+      "path": "performance/efficient-background-processing.md",
+      "title": "Efficient Background Processing",
+      "summary": "Conserve system resources and battery life by pausing background JavaScript execution (such as &lt;canvas&gt; animations, WebGL rendering, or high-frequency WebSocket data polling) when the…"
+    },
+    {
+      "id": "faster-spa-view-transitions",
+      "category": "performance",
+      "path": "performance/faster-spa-view-transitions.md",
+      "title": "Faster SPA View Transitions via State Caching",
+      "summary": "Enable faster transitions back to previously visited views in a Single-Page Application (SPA) by preserving their structural DOM state instead of destroying and rebuilding them on every navigation."
+    },
+    {
+      "id": "flicker-free-client-side-ab-testing",
+      "category": "performance",
+      "path": "performance/flicker-free-client-side-ab-testing.md",
+      "title": "Flicker-Free Client-Side A/B Testing",
+      "summary": "Deliver and render A/B tests, multi-variate tests, or other experiments using client-side JavaScript to alter or inject HTML, CSS, and JavaScript without the original content showing first before…"
+    },
+    {
+      "id": "full-session-analytics",
+      "category": "performance",
+      "path": "performance/full-session-analytics.md",
+      "title": "Reliably measure full-session analytics and telemetry",
+      "summary": "Reliably track analytics, Core Web Vitals, errors, and telemetry data across the user's entire page visit, and defer sending of the data until the user leaves the page."
+    },
+    {
+      "id": "identify-heavy-scripts",
+      "category": "performance",
+      "path": "performance/identify-heavy-scripts.md",
+      "title": "Identify heavy-running JavaScript",
+      "summary": "Identify the scripts most responsible for long animation frames"
+    },
+    {
+      "id": "identify-inp-causes",
+      "category": "performance",
+      "path": "performance/identify-inp-causes.md",
+      "title": "Identify causes of poor INP",
+      "summary": "Identify slow-running JavaScript and other causes of poor Interaction to Next Paint (INP) responsiveness."
+    },
+    {
+      "id": "improve-next-page-load-performance",
+      "category": "performance",
+      "path": "performance/improve-next-page-load-performance.md",
+      "title": "Improve next page load performance",
+      "summary": "Improve page load performance by prefetching or prerendering pages that the user is likely to visit next."
+    },
+    {
+      "id": "interaction-paint-timing",
+      "category": "performance",
+      "path": "performance/interaction-paint-timing.md",
+      "title": "Measure interaction and soft-navigation paint timing",
+      "summary": "Measure the time it takes for user interactions and client-side navigations to render new contentful updates on screen."
+    },
+    {
+      "id": "interactions-in-complex-layouts",
+      "category": "performance",
+      "path": "performance/interactions-in-complex-layouts.md",
+      "title": "Optimizing Interactions in Complex Layouts",
+      "summary": "Make interactions snappier and more responsive (reducing Interaction to Next Paint (INP) scores) by avoiding layout re-calculations in complex layouts, such as data-heavy dashboards or…"
+    },
+    {
+      "id": "large-scene-rendering",
+      "category": "performance",
+      "path": "performance/large-scene-rendering.md",
+      "title": "Rendering scenes with thousands of different objects",
+      "summary": "Render scenes with thousands of different objects, such as CAD assemblies, multi-layer design canvases, or large 3D worlds whose visible objects change as the camera moves, at high frame rates."
+    },
+    {
+      "id": "lazy-load-video-and-audio",
+      "category": "performance",
+      "path": "performance/lazy-load-video-and-audio.md",
+      "title": "Lazy load video and audio",
+      "summary": "Defer downloading offscreen video and audio assets, including video poster images and preloaded media data, until the media player approaches the viewport to conserve bandwidth and reduce network…"
+    },
+    {
+      "id": "optimize-image-priority",
+      "category": "performance",
+      "path": "performance/optimize-image-priority.md",
+      "title": "Optimize image priority",
+      "summary": "Optimize the loading priority of Largest Contentful Paint (LCP) candidate images and deprioritize non-critical images to reduce critical resource load delays."
+    },
+    {
+      "id": "optimize-preload-priority",
+      "category": "performance",
+      "path": "performance/optimize-preload-priority.md",
+      "title": "Optimize preload priority",
+      "summary": "Optimize the relative priority of preloaded content to reduce critical resource load delays."
+    },
+    {
+      "id": "optimize-script-priority",
+      "category": "performance",
+      "path": "performance/optimize-script-priority.md",
+      "title": "Optimize script priority",
+      "summary": "Optimize the loading priority of scripts by boosting critical asynchronous scripts and deprioritizing non-essential or late-body scripts to improve sequencing and reduce delays."
+    },
+    {
+      "id": "out-of-order-html-streaming",
+      "category": "performance",
+      "path": "performance/out-of-order-html-streaming.md",
+      "title": "Out-of-Order (OOO) HTML Streaming",
+      "summary": "Declaratively update a page with content streamed later into the same HTML document or via imperative JavaScript APIs."
+    },
+    {
+      "id": "performance",
+      "category": "performance",
+      "path": "performance/performance.md",
+      "title": "Performance",
+      "summary": "The Critical Rendering Path dictates how quickly the browser converts HTML, CSS, and JavaScript into painted pixels."
+    },
+    {
+      "id": "resolution-optimized-pseudo-elements",
+      "category": "performance",
+      "path": "performance/resolution-optimized-pseudo-elements.md",
+      "title": "Resolution Optimized Pseudo Elements",
+      "summary": "Use resolution-optimized images in CSS pseudo-elements (such as ::before and ::after) to reduce the number of DOM nodes."
+    },
+    {
+      "id": "schedule-tasks-by-priority",
+      "category": "performance",
+      "path": "performance/schedule-tasks-by-priority.md",
+      "title": "Schedule Tasks By Priority",
+      "summary": "Schedule, reprioritize, or abort queued tasks across priority levels so critical user input runs ahead of background work."
+    },
+    {
+      "id": "privacy",
+      "category": "privacy",
+      "path": "privacy/privacy.md",
+      "title": "Web Privacy Guidelines for Developers",
+      "summary": "Action-oriented guidelines for web developers to implement privacy by design, data minimization, third-party audits, and secure data handling. Use this skill when designing applications, integrating…"
+    },
+    {
+      "id": "install-web-app",
+      "category": "pwa",
+      "path": "pwa/install-web-app.md",
+      "title": "Installing web applications",
+      "summary": "Install web applications from a page using browser-controlled consent UI."
+    },
+    {
+      "id": "migrate-web-app-origin",
+      "category": "pwa",
+      "path": "pwa/migrate-web-app-origin.md",
+      "title": "Migrating the Origin of an Installed Web App",
+      "summary": "Transfer an installed web app to a new origin while preserving user configuration and OS-level shortcuts."
+    },
+    {
+      "id": "client-side-encryption",
+      "category": "security",
+      "path": "security/client-side-encryption.md",
+      "title": "Encrypt data client-side with WebCrypto",
+      "summary": "Establish shared secrets using public-key encapsulation or key agreement—including hybrid and post-quantum protection—and encrypt sensitive data in the browser with authenticated encryption."
+    },
+    {
+      "id": "digital-signatures",
+      "category": "security",
+      "path": "security/digital-signatures.md",
+      "title": "Sign and verify data with WebCrypto",
+      "summary": "Sign and verify messages, tokens, or artifacts in the browser using classical or quantum-resistant (post-quantum) asymmetric keys to ensure data integrity and authenticity."
+    },
+    {
+      "id": "local-network-access",
+      "category": "security",
+      "path": "security/local-network-access.md",
+      "title": "Local Network Access",
+      "summary": "Access resources on a user's local network or loopback interface from a public web application."
+    },
+    {
+      "id": "passkey-authentication",
+      "category": "security",
+      "path": "security/passkey-authentication.md",
+      "title": "Passkey Authentication",
+      "summary": "Authenticate a returning user with a passkey for primary sign-in."
+    },
+    {
+      "id": "passkey-conditional-create",
+      "category": "security",
+      "path": "security/passkey-conditional-create.md",
+      "title": "Passkey Conditional Create (Post-Login Promotion)",
+      "summary": "Silently register a passkey for an existing user after a successful password login."
+    },
+    {
+      "id": "passkey-management",
+      "category": "security",
+      "path": "security/passkey-management.md",
+      "title": "Passkey Management",
+      "summary": "Let users view and manage the passkeys registered to their account."
+    },
+    {
+      "id": "passkey-reauthentication",
+      "category": "security",
+      "path": "security/passkey-reauthentication.md",
+      "title": "Passkey Reauthentication",
+      "summary": "Verify a signed-in user's identity using their existing passkeys before a sensitive action."
+    },
+    {
+      "id": "passkey-registration",
+      "category": "security",
+      "path": "security/passkey-registration.md",
+      "title": "Passkey Registration",
+      "summary": "Register a passkey for an existing user account."
+    },
+    {
+      "id": "passkeys",
+      "category": "security",
+      "path": "security/passkeys.md",
+      "title": "Passkeys Orientation",
+      "summary": "Comprehensive orientation and cross-cutting principles for implementing WebAuthn and Passkeys in web applications. Use this guide when handling passkey registration, authentication, management, or…"
+    },
+    {
+      "id": "quick-sign-ins",
+      "category": "security",
+      "path": "security/quick-sign-ins.md",
+      "title": "Quick sign-ins with immediate UI mode",
+      "summary": "Authenticate returning users in place with their saved passkeys or passwords before navigating to a sign-in page or interrupting their workflow."
+    },
+    {
+      "id": "restrict-outbound-connections",
+      "category": "security",
+      "path": "security/restrict-outbound-connections.md",
+      "title": "Restrict outbound network connections with Connection Allowlists",
+      "summary": "Restrict a page or worker to communicating only with an explicit allowlist of network endpoints to prevent unauthorized third-party requests and client-side data exfiltration."
+    },
+    {
+      "id": "sanitize-untrusted-html",
+      "category": "security",
+      "path": "security/sanitize-untrusted-html.md",
+      "title": "Sanitizing Untrusted HTML",
+      "summary": "Safely parse and display untrusted HTML content from user input by removing unsafe elements and attributes."
+    },
+    {
+      "id": "secure-external-subresources",
+      "category": "security",
+      "path": "security/secure-external-subresources.md",
+      "title": "Secure external subresources with Subresource Integrity, CORS, and Referrer Policy",
+      "summary": "Verify the cryptographic integrity of external scripts, stylesheets, fonts, and images loaded from third-party origins, and control whether those requests send credentials or referrer URLs."
+    },
+    {
+      "id": "security",
+      "category": "security",
+      "path": "security/security.md",
+      "title": "Web Security",
+      "summary": "Preventative security guidelines for web developers (XSS, CSP, Cookies, Cross-Origin Isolation). Use this skill to guide the process of auditing, testing, and deploying security policies safely."
+    },
+    {
+      "id": "trusted-types",
+      "category": "security",
+      "path": "security/trusted-types.md",
+      "title": "Prevent DOM-based XSS attacks with Trusted Types",
+      "summary": "Prevent DOM-based XSS attacks by defining a Trusted Types policy to sanitize untrusted HTML, using the policy when writing to DOM sinks like innerHTML, and enforcing Trusted Types via Content…"
+    },
+    {
+      "id": "validate-origins",
+      "category": "security",
+      "path": "security/validate-origins.md",
+      "title": "Compare and validate web origins and sites",
+      "summary": "Compare and validate web origins and sites safely across cross-document messages and URLs without error-prone string parsing."
+    },
+    {
+      "id": "verify-email-ownership",
+      "category": "security",
+      "path": "security/verify-email-ownership.md",
+      "title": "Verify email address ownership",
+      "summary": "Verify that a user owns an email address during account creation, sign-in, or recovery without sending a one-time passcode or magic link email."
+    },
+    {
+      "id": "carousel-slide-effects",
+      "category": "ui-atoms",
+      "path": "ui-atoms/carousel-slide-effects.md",
+      "title": "Build Carousel Slide Effects",
+      "summary": "Create a carousel of slides with images or other visual elements, where each slide animates as they enter/center/exit their scroller. For example, the slides may fade-in/fade-out, rotate, get bigger…"
+    },
+    {
+      "id": "component-specific-light-dark-theme",
+      "category": "ui-atoms",
+      "path": "ui-atoms/component-specific-light-dark-theme.md",
+      "title": "Component-specific light/dark themes",
+      "summary": "Force certain elements to be in light mode or dark mode (e.g. code blocks, media players, etc) independently of the page's color-scheme."
+    },
+    {
+      "id": "icons",
+      "category": "ui-atoms",
+      "path": "ui-atoms/icons.md",
+      "title": "Using and managing icons",
+      "summary": "Display and manage icons that can be set and parameterized from CSS, are fast to load, crisp at any resolution and are properly exposed to (or hidden from) assistive technologies."
+    },
+    {
+      "id": "position-aware-tooltips",
+      "category": "ui-atoms",
+      "path": "ui-atoms/position-aware-tooltips.md",
+      "title": "Position Aware Tooltips",
+      "summary": "Build tooltips and popovers with directional arrows (or other visual styling) that automatically point the correct way when the element flips to a fallback position."
+    },
+    {
+      "id": "pull-to-reveal",
+      "category": "ui-atoms",
+      "path": "ui-atoms/pull-to-reveal.md",
+      "title": "Pull to Reveal",
+      "summary": "Build a pull-to-reveal feature that would enable the user to pull down on the screen to reveal more content, like a search bar."
+    },
+    {
+      "id": "responsive-table",
+      "category": "ui-atoms",
+      "path": "ui-atoms/responsive-table.md",
+      "title": "Responsive tables",
+      "summary": "Build a data table that presents tabular data with proper header semantics, and remains readable and navigable on small screens and with assistive technologies."
+    },
+    {
+      "id": "scroll-position-aware-elements",
+      "category": "ui-atoms",
+      "path": "ui-atoms/scroll-position-aware-elements.md",
+      "title": "Scroll Position Aware Elements",
+      "summary": "Build floating buttons or widgets (back-to-top, scroll-to-bottom, chat launchers, etc.) that appear and disappear based on whether the user has scrolled at all."
+    },
+    {
+      "id": "scroll-progress-indicator",
+      "category": "ui-atoms",
+      "path": "ui-atoms/scroll-progress-indicator.md",
+      "title": "Build a Scroll Progress Indicator",
+      "summary": "Create a scroll progress bar, stepped progress tracker, or any visual affordance that communicates how far through a page or section the user has scrolled."
+    },
+    {
+      "id": "scrollability-affordance-hints",
+      "category": "ui-atoms",
+      "path": "ui-atoms/scrollability-affordance-hints.md",
+      "title": "Scrollability Affordance Hints",
+      "summary": "Build scroll shadows or fading edges that appear only when there's actually more content to scroll to in that direction."
+    },
+    {
+      "id": "shrinking-header-on-scroll",
+      "category": "ui-atoms",
+      "path": "ui-atoms/shrinking-header-on-scroll.md",
+      "title": "Shrinking header on scroll",
+      "summary": "Smoothly animate a fixed header or full-page cover on scroll to dynamically shrink, gain shadows, and transform its layout over a predefined scroll distance."
+    },
+    {
+      "id": "single-line-overflow",
+      "category": "ui-atoms",
+      "path": "ui-atoms/single-line-overflow.md",
+      "title": "Single-line text overflow",
+      "summary": "Show text that must stay on one line, such as a tab label, table cell, navigation item, or file name, in a space it may not fit, without breaking the layout or losing the text."
+    },
+    {
+      "id": "state-aware-sticky-headers",
+      "category": "ui-atoms",
+      "path": "ui-atoms/state-aware-sticky-headers.md",
+      "title": "State-Aware Sticky Headers",
+      "summary": "Build sticky section headers or navbars that visually transform when they're actually \"stuck\" at the top, changing their color scheme or gaining a shadow."
+    },
+    {
+      "id": "viewport-aware-dropdowns",
+      "category": "ui-atoms",
+      "path": "ui-atoms/viewport-aware-dropdowns.md",
+      "title": "Viewport-Aware Dropdowns",
+      "summary": "Position dropdowns, flyouts, or contextual action panels tethered to a trigger button so they automatically flip axes at viewport edges instead of getting clipped."
+    },
+    {
+      "id": "2d-panning",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/2d-panning.md",
+      "title": "Two-Dimensional Panning",
+      "summary": "Allow users to freely pan or scroll two-dimensional surfaces—such as maps, zoomed images, infinite canvases, or large data grids—across both directions (whether diagonally or changing direction…"
+    },
+    {
+      "id": "anchor-positioning-tab-underline",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/anchor-positioning-tab-underline.md",
+      "title": "Anchor Positioning Tab Underline",
+      "summary": "Transition an element seamlessly between two target element positions. For example, moving a selected tab underline between the previously selected tab and the currently selected tab."
+    },
+    {
+      "id": "animate-element-entry-exit",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/animate-element-entry-exit.md",
+      "title": "Animate Element Entry and Exit",
+      "summary": "Smoothly hide/show elements as they are added/removed from the DOM or as their display values are toggled."
+    },
+    {
+      "id": "animate-to-from-top-layer",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/animate-to-from-top-layer.md",
+      "title": "Animate Elements To and From Top Layer",
+      "summary": "Animate elements such as dialogs, popovers, and tooltips as they're entering/exiting the top layer."
+    },
+    {
+      "id": "carousel-snap-highlights",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/carousel-snap-highlights.md",
+      "title": "Carousel Snap Highlights",
+      "summary": "Visually highlight the currently snapped non-interactive item in scroll-snapping carousels, galleries, or full-page swipe experiences. For example, expanding a card when snapped, or revealing hidden…"
+    },
+    {
+      "id": "consistent-cross-document-transitions",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/consistent-cross-document-transitions.md",
+      "title": "Consistent Cross-Document Transitions",
+      "summary": "Ensure critical page state is loaded and stable before initiating a cross-document view transition. This means critical CSS styles are loaded and applied, critical JavaScript is loaded and run, and…"
+    },
+    {
+      "id": "cross-document-transitions",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/cross-document-transitions.md",
+      "title": "Cross-Document Transitions",
+      "summary": "Create smooth, seamless transitions between full page navigations, such as cross-fades, custom reveal effects, or morphing of content from one page to the next."
+    },
+    {
+      "id": "custom-button-actions",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/custom-button-actions.md",
+      "title": "Custom Button Actions",
+      "summary": "Declaratively connect a button to any element to trigger custom, application-specific actions using declarative button commands, invoker commands, button commands, custom commands, or declarative…"
+    },
+    {
+      "id": "declarative-dialog-popover-control",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/declarative-dialog-popover-control.md",
+      "title": "Declarative Dialog and Popover Control",
+      "summary": "Toggle the visibility of a dialog or popover from a button without writing JavaScript."
+    },
+    {
+      "id": "directional-navigation-transitions",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/directional-navigation-transitions.md",
+      "title": "Directional Navigation Transitions",
+      "summary": "Animate visual state changes to reflect the direction of a user's navigational flow, such as sliding new content in from the right when advancing forward or from the left when returning to a…"
+    },
+    {
+      "id": "drag-and-drop",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/drag-and-drop.md",
+      "title": "Rearrange Items with Drag and Drop",
+      "summary": "Support dragging to rearrange the children of a container along one axis (horizontal or vertical) while preserving their state and accessible order."
+    },
+    {
+      "id": "drag",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/drag.md",
+      "title": "Build a Draggable Element",
+      "summary": "Support dragging to move a floating element around the page."
+    },
+    {
+      "id": "dynamic-sibling-animations",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/dynamic-sibling-animations.md",
+      "title": "Creating a stagger animation",
+      "summary": "Stagger animation or transition timing across sibling elements so each one starts after a computed delay based on its position in the sibling list."
+    },
+    {
+      "id": "dynamic-sort",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/dynamic-sort.md",
+      "title": "Handling dynamic user-triggered changes to sort order",
+      "summary": "Best practices for handling dynamic user-triggered reordering of a container's children (e.g. list items, table rows, or a card grid), with optional animated reordering that respects user…"
+    },
+    {
+      "id": "group-element-transitions",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/group-element-transitions.md",
+      "title": "Smoothly rearrange cards, lists, and groups of elements on add, remove, or reorder",
+      "summary": "Smoothly rearrange and animate list items, cards, or grid elements into their new positions simultaneously when adding, removing, shuffling, or reordering—such as removing a product from a shopping…"
+    },
+    {
+      "id": "highlight-text-ranges",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/highlight-text-ranges.md",
+      "title": "Highlight Text Ranges",
+      "summary": "Highlight arbitrary text ranges on a page such as search results, spelling errors, or collaborative editing cursors."
+    },
+    {
+      "id": "interactive-content-reveal",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/interactive-content-reveal.md",
+      "title": "Interactive Content Reveal",
+      "summary": "Create interactive reveal effects, such as a spotlight that follows the user's pointer to uncover details within an image or UI section."
+    },
+    {
+      "id": "interest-triggered-action-previews",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/interest-triggered-action-previews.md",
+      "title": "Interest Triggered Action Previews",
+      "summary": "Show a live preview of a button's effect when a user signals interest (e.g. hovering, focusing, or long-pressing) but before they commit to clicking."
+    },
+    {
+      "id": "interest-triggered-tooltips",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/interest-triggered-tooltips.md",
+      "title": "Show a tooltip when hovering",
+      "summary": "Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click."
+    },
+    {
+      "id": "light-dismiss-a-dialog",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/light-dismiss-a-dialog.md",
+      "title": "Light-Dismiss a Dialog",
+      "summary": "Create a modal dialog that can be closed via light dismiss (i.e. clicking or tapping outside of the dialog)"
+    },
+    {
+      "id": "motion",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/motion.md",
+      "title": "Motion",
+      "summary": "Animate UI with CSS transitions, animations, scroll-driven animations, and view transitions while keeping motion on the compositor and respecting reduced-motion preferences."
+    },
+    {
+      "id": "move-dom-element-without-losing-state",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/move-dom-element-without-losing-state.md",
+      "title": "Move DOM Element Without Losing State",
+      "summary": "Move or reparent a DOM element without losing important element state, such as interactivity states (:focus/:active), &lt;iframe&gt; loading state, animation/transition state, etc"
+    },
+    {
+      "id": "parallax-scroll-effects",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/parallax-scroll-effects.md",
+      "title": "Build a Parallax Effect on Scroll",
+      "summary": "Create scroll-based effects (such as parallax) where foreground and background layers move at different rates, creating a sense of depth as the user scrolls."
+    },
+    {
+      "id": "persistent-top-layer-ui",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/persistent-top-layer-ui.md",
+      "title": "Persistent Top Layer UI",
+      "summary": "Keep a modal dialog, fullscreen element, or native popover visibly open and functionally active when its underlying DOM node is moved or reparented in the DOM."
+    },
+    {
+      "id": "physics-based-easing",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/physics-based-easing.md",
+      "title": "Physics Based Easing",
+      "summary": "Create custom, physics-based animation and transition effects, like bounce and spring, that feel more natural and engaging than traditional easing curves."
+    },
+    {
+      "id": "platform-controls-dismiss-dialog",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/platform-controls-dismiss-dialog.md",
+      "title": "Platform Controls Dismiss Dialog",
+      "summary": "Create a modal dialog that can be closed via standard platform-specific user actions, such as pressing the Esc key on desktop platforms, or a \"back\" or \"dismiss\" gesture on mobile platforms"
+    },
+    {
+      "id": "prevent-page-scroll-under-modal-dialog",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/prevent-page-scroll-under-modal-dialog.md",
+      "title": "Prevent the Page Underneath a Modal Dialog from Scrolling",
+      "summary": "Prevent the underlying page from scrolling while a modal dialog is open."
+    },
+    {
+      "id": "same-document-transitions",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/same-document-transitions.md",
+      "title": "Same Document Transitions",
+      "summary": "Visually connect persisting elements across different page states or navigations in a Single Page Application (SPA) (e.g. expanding a product thumbnail into a full-bleed hero image) by smoothly…"
+    },
+    {
+      "id": "scoped-component-transitions",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/scoped-component-transitions.md",
+      "title": "Scoped Component Transitions",
+      "summary": "Animate state changes inside a single component (a card, list, panel, or other subtree) while the rest of the page remains interactive, and other transitions run concurrently."
+    },
+    {
+      "id": "scroll-completion-effects",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/scroll-completion-effects.md",
+      "title": "Triggering Effects After Programmatic Scrolling Completes",
+      "summary": "Trigger visual effects, animations, or focus changes on a target element only after a smooth programmatic scroll to that element has finished."
+    },
+    {
+      "id": "scroll-entry-exit-effects",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/scroll-entry-exit-effects.md",
+      "title": "Add entry and exit effects to elements as they enter or exit the scrollport",
+      "summary": "Create fade-in, scale-up, or other complex reveal-type effects on elements as they enter and exit the scrollport (or viewport) while the user is scrolling."
+    },
+    {
+      "id": "scroll-snap-realtime-feedback",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/scroll-snap-realtime-feedback.md",
+      "title": "Scroll Snap Real-Time Feedback",
+      "summary": "Provide real-time visual feedback in linked UI elements while a user scrolls through snap-aligned content, before the scroll gesture completes."
+    },
+    {
+      "id": "scroll-snap-state-sync",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/scroll-snap-state-sync.md",
+      "title": "Scroll Snap State Sync",
+      "summary": "Synchronize navigation indicators, linked content panels, and analytics tracking with the actively snapped item in a scrollable container."
+    },
+    {
+      "id": "scroll-target-on-load",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/scroll-target-on-load.md",
+      "title": "Set a scroll target for the initial render",
+      "summary": "Build a scrollable list of elements (e.g. a carousel of images or a chat conversation thread) that can be displayed with a particular element scrolled into view on the initial render."
+    },
+    {
+      "id": "scrollytelling",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/scrollytelling.md",
+      "title": "Scrollytelling",
+      "summary": "Animate visual properties on a target element — such as fading a backdrop, shifting a background color, or to create scrollytelling experiences — driven entirely by the scrollport position of a…"
+    },
+    {
+      "id": "search-hidden-content",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/search-hidden-content.md",
+      "title": "Search hidden content",
+      "summary": "Hide content from view using patterns such as accordions, tabs, and \"Read more\" sections, while ensuring the hidden text reveals itself during native \"Find in page\" searches, allows search engine…"
+    },
+    {
+      "id": "sortable-table",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/sortable-table.md",
+      "title": "Sortable Table",
+      "summary": "Progressively enhance a data table with behaviors that allow users to sort rows by clicking on column headers."
+    },
+    {
+      "id": "spatial-navigation",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/spatial-navigation.md",
+      "title": "Spatial Navigation (Directional Keypad Focus)",
+      "summary": "Implement accessible spatial navigation using arrow keys that works correctly in different layout modes (grid etc)"
+    },
+    {
+      "id": "swipe-to-remove",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/swipe-to-remove.md",
+      "title": "Swipe to remove",
+      "summary": "Let users act on items in a list (remove, archive, mark as read, etc.) with a horizontal swipe gesture, so they can process entries quickly without tapping a separate control."
+    },
+    {
+      "id": "swipe-to-reveal",
+      "category": "ui-behaviors",
+      "path": "ui-behaviors/swipe-to-reveal.md",
+      "title": "Swipe to reveal",
+      "summary": "Let users swipe horizontally on a list item or content pane to reveal contextual action buttons or a side menu without automatically triggering an action."
+    },
+    {
+      "id": "accordion",
+      "category": "ui-components",
+      "path": "ui-components/accordion.md",
+      "title": "Accordion",
+      "summary": "Build an accordion component with animation, optional exclusive (one-open-at-a-time) behavior, and brand-consistent styling."
+    },
+    {
+      "id": "app-menus",
+      "category": "ui-components",
+      "path": "ui-components/app-menus.md",
+      "title": "Build an application menu bar",
+      "summary": "Build an application menu bar where several top-level menus (such as File, Edit, and View) act as a single keyboard stop and switch between each other on hover or arrow keys."
+    },
+    {
+      "id": "breadcrumbs",
+      "category": "ui-components",
+      "path": "ui-components/breadcrumbs.md",
+      "title": "Build breadcrumbs",
+      "summary": "Build a breadcrumb trail that shows the user's location within a site hierarchy and lets them navigate to ancestor pages."
+    },
+    {
+      "id": "card",
+      "category": "ui-components",
+      "path": "ui-components/card.md",
+      "title": "Build a Card",
+      "summary": "Build a card component that adapts its presentation to its own available space and contents."
+    },
+    {
+      "id": "carousel",
+      "category": "ui-components",
+      "path": "ui-components/carousel.md",
+      "title": "Build a carousel",
+      "summary": "Build a carousel component that displays a set of items in a horizontal or vertical layout."
+    },
+    {
+      "id": "checkbox",
+      "category": "ui-components",
+      "path": "ui-components/checkbox.md",
+      "title": "Styling Checkboxes",
+      "summary": "Style checkboxes, including custom icons, layout, colors, check/uncheck animations, while preserving native functionality and accessibility."
+    },
+    {
+      "id": "context-menu",
+      "category": "ui-components",
+      "path": "ui-components/context-menu.md",
+      "title": "Context Menu",
+      "summary": "Build a context menu component that displays a list of options or actions for interacting with an element or specific context (e.g. by right clicking)."
+    },
+    {
+      "id": "copy-button",
+      "category": "ui-components",
+      "path": "ui-components/copy-button.md",
+      "title": "Copy button",
+      "summary": "Build a copy button that copies text from arbitrary elements to the clipboard."
+    },
+    {
+      "id": "dark-mode-toggle",
+      "category": "ui-components",
+      "path": "ui-components/dark-mode-toggle.md",
+      "title": "Dark mode toggles",
+      "summary": "Build a dark mode toggle component that allows users to override their system color scheme preference for the current site."
+    },
+    {
+      "id": "dialog",
+      "category": "ui-components",
+      "path": "ui-components/dialog.md",
+      "title": "Dialog",
+      "summary": "Build a modal or non-modal dialog component that is accessible, manages focus appropriately, and can be dismissed the way users expect on each platform."
+    },
+    {
+      "id": "hovercard",
+      "category": "ui-components",
+      "path": "ui-components/hovercard.md",
+      "title": "Build an interactive hovercard",
+      "summary": "Build a hovercard component that displays an interactive structured preview of the page a certain type of link (e.g. a user profile) will navigate to when hovered over."
+    },
+    {
+      "id": "menu",
+      "category": "ui-components",
+      "path": "ui-components/menu.md",
+      "title": "Build a popup menu",
+      "summary": "Build a menu component that displays a list of options or actions, with support for nested submenus."
+    },
+    {
+      "id": "navbar",
+      "category": "ui-components",
+      "path": "ui-components/navbar.md",
+      "title": "Responsive Site Navigation",
+      "summary": "Build a site navigation bar that adapts across screen sizes and indicates the current page."
+    },
+    {
+      "id": "navigation-drawer",
+      "category": "ui-components",
+      "path": "ui-components/navigation-drawer.md",
+      "title": "Navigation Drawer",
+      "summary": "Create a navigation drawer component that, when triggered from a menu button, slides in from the side overlaid on top of existing page content, and slides out when dismissed (by swiping away…"
+    },
+    {
+      "id": "persistent-app-tours",
+      "category": "ui-components",
+      "path": "ui-components/persistent-app-tours.md",
+      "title": "Creating Persistent App Tours",
+      "summary": "Create persistent onboarding walkthroughs using tethered native overlays that stay open during user interaction."
+    },
+    {
+      "id": "persistent-toast-notifications",
+      "category": "ui-components",
+      "path": "ui-components/persistent-toast-notifications.md",
+      "title": "Creating Toast Notifications",
+      "summary": "Create non-intrusive toast and overlay notifications for persistent, stackable messaging and state communication."
+    },
+    {
+      "id": "progress-ring",
+      "category": "ui-components",
+      "path": "ui-components/progress-ring.md",
+      "title": "Progress ring",
+      "summary": "Build a progress ring component that visually represents the completion status of a task or process, with support for content in the center and brand-consistent styling."
+    },
+    {
+      "id": "progress",
+      "category": "ui-components",
+      "path": "ui-components/progress.md",
+      "title": "Build a Styled Progress Bar",
+      "summary": "Build a styled progress bar that communicates completion of a task or process, in both determinate and indeterminate states."
+    },
+    {
+      "id": "scrollspy",
+      "category": "ui-components",
+      "path": "ui-components/scrollspy.md",
+      "title": "Build a Scrollspy Navigation",
+      "summary": "Highlight the currently visible section of a page in a navigation menu"
+    },
+    {
+      "id": "spinner",
+      "category": "ui-components",
+      "path": "ui-components/spinner.md",
+      "title": "Loading spinner",
+      "summary": "Build a loading spinner that communicates busy state to all users, respects reduced-motion preferences, and animates efficiently."
+    },
+    {
+      "id": "stack-drill-down",
+      "category": "ui-components",
+      "path": "ui-components/stack-drill-down.md",
+      "title": "Stack Drill Down",
+      "summary": "Build full-screen hierarchical navigation that lets users drill down into nested views and swipe or navigate back to return, with browser history kept in sync."
+    },
+    {
+      "id": "tabs",
+      "category": "ui-components",
+      "path": "ui-components/tabs.md",
+      "title": "Tabbed interfaces",
+      "summary": "Build a responsive tabbed interface with good UX when not all tabs fit on screen."
+    },
+    {
+      "id": "toolbar",
+      "category": "ui-components",
+      "path": "ui-components/toolbar.md",
+      "title": "Build a toolbar",
+      "summary": "Build a toolbar component that displays a set of controls for performing actions."
+    },
+    {
+      "id": "content-first-noise-reduction",
+      "category": "user-experience",
+      "path": "user-experience/content-first-noise-reduction.md",
+      "title": "Maximize content and reduce noise",
+      "summary": "Maximize content and reduce noise by removing blocking popups, keeping persistent navigation compact, and moving secondary content behind on-demand disclosure."
+    },
+    {
+      "id": "form-factor-adaptation",
+      "category": "user-experience",
+      "path": "user-experience/form-factor-adaptation.md",
+      "title": "Adapt to the form factor",
+      "summary": "Adapt layouts, controls, and text to any device or container so touch targets stay usable, content fits its space, and nothing collides with system UI."
+    },
+    {
+      "id": "natural-interactions",
+      "category": "user-experience",
+      "path": "user-experience/natural-interactions.md",
+      "title": "Implement natural interactions",
+      "summary": "Implement natural interactions with clear hover, focus, and press feedback, motion that opens from its trigger, swipeable content, and keyboard-reachable actions."
+    },
+    {
+      "id": "adapt-scrollbar-to-contrast-preferences",
+      "category": "visual-design",
+      "path": "visual-design/adapt-scrollbar-to-contrast-preferences.md",
+      "title": "Adapt scrollbar to high-contrast preferences",
+      "summary": "Enhance scrollbar visibility for users who prefer high-contrast interfaces"
+    },
+    {
+      "id": "apply-webgl-shaders",
+      "category": "visual-design",
+      "path": "visual-design/apply-webgl-shaders.md",
+      "title": "Apply WebGL shaders to HTML content",
+      "summary": "Apply custom visual effects with WebGL shaders to HTML content."
+    },
+    {
+      "id": "browser-ui-theming",
+      "category": "visual-design",
+      "path": "visual-design/browser-ui-theming.md",
+      "title": "Theming browser-generated UI",
+      "summary": "Theme browser-generated UI such as text selection, scrollbars, form controls, and pickers with CSS instead of re-creating it with custom elements."
+    },
+    {
+      "id": "color",
+      "category": "visual-design",
+      "path": "visual-design/color.md",
+      "title": "Color",
+      "summary": "Color guidance for the web, including contrast requirements, light and dark color schemes, Forced Colors Mode, and generating tints and shades from a base color."
+    },
+    {
+      "id": "complex-shapes",
+      "category": "visual-design",
+      "path": "visual-design/complex-shapes.md",
+      "title": "Complex Shapes",
+      "summary": "Clip elements and their content to any free-form shape, like a symbol, brush stroke, or organic texture for more expressive designs."
+    },
+    {
+      "id": "contrast-color",
+      "category": "visual-design",
+      "path": "visual-design/contrast-color.md",
+      "title": "Ensure text readability with dynamic background colors",
+      "summary": "Select a readable text color with sufficient contrast on a dynamic background color."
+    },
+    {
+      "id": "custom-text-decorations",
+      "category": "visual-design",
+      "path": "visual-design/custom-text-decorations.md",
+      "title": "Custom text decorations",
+      "summary": "Add text decorations such as underlines, overlines, strikethroughs, or entirely custom shapes, with reveal animations, custom offsets and end insets, and flexible ink skipping."
+    },
+    {
+      "id": "customize-scrollbar-color-and-thickness",
+      "category": "visual-design",
+      "path": "visual-design/customize-scrollbar-color-and-thickness.md",
+      "title": "Customize the color or thickness of a scrollbar",
+      "summary": "Customize the color or thickness of a scrollbar"
+    },
+    {
+      "id": "dark-mode",
+      "category": "visual-design",
+      "path": "visual-design/dark-mode.md",
+      "title": "Dark mode",
+      "summary": "Implement dark mode support in a way that respects the user's light/dark theme preference and adapts browser UI (e.g. scrollbars, form controls, etc)"
+    },
+    {
+      "id": "equal-width-text-lines",
+      "category": "visual-design",
+      "path": "visual-design/equal-width-text-lines.md",
+      "title": "Equal-Width Text Lines",
+      "summary": "Make every line of a multi-line heading or lockup span the same width, as in poster-style or stacked-headline typography. Unlike justified text, the text itself is sized to the width rather than the…"
+    },
+    {
+      "id": "export-html-media-from-canvas",
+      "category": "visual-design",
+      "path": "visual-design/export-html-media-from-canvas.md",
+      "title": "Export HTML content from canvas",
+      "summary": "Capture and export dynamic HTML content as images or video frames from within canvas."
+    },
+    {
+      "id": "expose-canvas-content-to-browser-features",
+      "category": "visual-design",
+      "path": "visual-design/expose-canvas-content-to-browser-features.md",
+      "title": "Expose canvas content to browser features",
+      "summary": "Expose content rendered in a canvas to browser features like assistive technologies, translation, or reading mode."
+    },
+    {
+      "id": "improve-text-layout-and-legibility",
+      "category": "visual-design",
+      "path": "visual-design/improve-text-layout-and-legibility.md",
+      "title": "Improve Text Layout and Legibility",
+      "summary": "Improve the layout and legibility of short standalone text content, such as headings no longer than a few lines, by enabling the browser to apply evenly balanced line breaks when wrapping text."
+    },
+    {
+      "id": "interactive-content-in-3d-scenes",
+      "category": "visual-design",
+      "path": "visual-design/interactive-content-in-3d-scenes.md",
+      "title": "Enable interactive HTML content in 3D scenes",
+      "summary": "Integrate interactive HTML elements into a 3D scene."
+    },
+    {
+      "id": "precise-text-alignment",
+      "category": "visual-design",
+      "path": "visual-design/precise-text-alignment.md",
+      "title": "Precise Text Alignment",
+      "summary": "Achieve precise vertical alignment with text of any font. For example, exactly equal visual padding above and below text, or aligning text perfectly flush with adjacent icons or images."
+    },
+    {
+      "id": "shaped-cutouts",
+      "category": "visual-design",
+      "path": "visual-design/shaped-cutouts.md",
+      "title": "Shaped Cutouts",
+      "summary": "Combine multiple shapes to create complex cutouts or 'knockout' effects in elements, such as adding a notch to an element."
+    },
+    {
+      "id": "teaser",
+      "category": "visual-design",
+      "path": "visual-design/teaser.md",
+      "title": "Teaser",
+      "summary": "Fade out or blur the end of hard-truncated or payment-walled content so that it blends into the background behind it."
+    },
+    {
+      "id": "typography",
+      "category": "visual-design",
+      "path": "visual-design/typography.md",
+      "title": "Typography",
+      "summary": "Typography best practices for the web, including font sizing units, line height, text wrapping and balancing, and fluid type that scales with the viewport."
+    },
+    {
+      "id": "visual-effects",
+      "category": "visual-design",
+      "path": "visual-design/visual-effects.md",
+      "title": "Visual effects",
+      "summary": "Visual effects with CSS such as layered shadows, blend modes, gradients with predictable color interpolation, and patterns like stripes, checkerboards, dots, and pie charts built from gradients alone."
+    },
+    {
+      "id": "visually-stable-font-fallbacks",
+      "category": "visual-design",
+      "path": "visual-design/visually-stable-font-fallbacks.md",
+      "title": "Visually Stable Font Fallbacks",
+      "summary": "Define font styles such that text remains readable and visually consistent in the event that there's a swap between the preferred font and one of the fallbacks (or vice versa)."
+    },
+    {
+      "id": "visually-stable-mixed-fonts",
+      "category": "visual-design",
+      "path": "visual-design/visually-stable-mixed-fonts.md",
+      "title": "Visually Stable Mixed Fonts",
+      "summary": "Define font styles such that text remains readable and visually consistent in situations where multiple fonts are used to render a single block of text."
+    },
+    {
+      "id": "visually-texture-content",
+      "category": "visual-design",
+      "path": "visual-design/visually-texture-content.md",
+      "title": "Visually Texture Content",
+      "summary": "Apply realistic weathering and texture patterns to elements to give them an organic, aged, or physical material appearance."
+    },
+    {
+      "id": "cpp-on-the-web",
+      "category": "wasm",
+      "path": "wasm/cpp-on-the-web.md",
+      "title": "Compiling C and C++ to WebAssembly with Emscripten",
+      "summary": "Compile C/C++ to WebAssembly using Emscripten"
+    },
+    {
+      "id": "agentic-forms",
+      "category": "webmcp",
+      "path": "webmcp/agentic-forms.md",
+      "title": "Agentic Forms",
+      "summary": "Expose client-side functionality as tools to AI agents by annotating standard HTML forms with WebMCP attributes."
+    },
+    {
+      "id": "agentic-javascript-tools",
+      "category": "webmcp",
+      "path": "webmcp/agentic-javascript-tools.md",
+      "title": "Agentic JavaScript Tools",
+      "summary": "Programmatically register client-side JavaScript functions as tools for AI agents using the WebMCP Imperative API."
+    },
+    {
+      "id": "webmcp",
+      "category": "webmcp",
+      "path": "webmcp/webmcp.md",
+      "title": "WebMCP",
+      "summary": "Use this guide to implement WebMCP in browser applications, exposing client-side functionality as tools to AI agents via declarative or imperative APIs."
+    }
+  ]
+}

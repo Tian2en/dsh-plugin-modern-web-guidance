@@ -1,0 +1,5 @@
+# DSH bundle patch for @dsh/plugin-modern-web-guidance
+- insert:
+    - id: modern-web-guidance
+      name: '@dsh/plugin-modern-web-guidance'
+      config: {}

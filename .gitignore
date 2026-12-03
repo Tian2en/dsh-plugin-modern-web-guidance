@@ -1,0 +1,13 @@
+node_modules/
+temp/
+
+# Build and packaging artifacts
+*.tgz
+*.log
+dist/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

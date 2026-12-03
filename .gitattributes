@@ -1,0 +1,8 @@
+# Normalize all text files to LF in the repository and in the worktree, so the
+# Markdown corpus stays byte-identical on Windows, macOS, and Linux.
+* text=auto eol=lf
+
+*.svg text eol=lf
+*.json text eol=lf
+*.mjs text eol=lf
+*.yml text eol=lf

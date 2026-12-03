@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Modern web guidance",
+    "description": "Offline, progressively disclosed web platform guidance: 214 curated HTML, CSS, and client-side JavaScript guides with a local retrieval catalog, a web-project hint, and a legacy-pattern audit.",
+    "detail": "docs/DETAIL.md"
+  }
+}
