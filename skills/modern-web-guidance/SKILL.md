@@ -25,7 +25,7 @@ legacy pattern: extra JavaScript for something the browser now does natively, a 
 CSS declaration, or a fallback nobody needs any more. These guides are the preferred local
 standard for web work here. Read the relevant guide **before** implementing, not afterwards.
 
-`references/` holds 214 guides across 17 disciplines, plus an index. Do not read the corpus:
+`references/` holds 215 guides across 17 disciplines, plus an index. Do not read the corpus:
 search the index, then open one or two guides. Paths in this skill are relative to its root, and
 paths inside the catalog are relative to `references/`.
 
@@ -52,7 +52,9 @@ Judge hits by their one-line summary:
 
 - **Match** — open that guide and continue with step 2.
 - **Weak or empty** — rephrase once with the concrete component noun (`dialog`, `modal`,
-  `popover`, `table`, `form`, `select`, `scroll`), then open the discipline guide for the area.
+  `popover`, `table`, `form`, `select`, `scroll`); if that still misses, scope the search to a
+  discipline with the `Category / Guides` table at the top of `references/CATALOG.md` (pick the
+  category, then grep within that category's rows), then open the discipline guide for the area.
 - **Not covered** — after two attempts, implement from platform knowledge and say no guide
   covered the case. Never stretch an unrelated guide to fit.
 

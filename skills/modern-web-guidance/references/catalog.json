@@ -1,12 +1,12 @@
 {
   "source": {
     "name": "modern-web-guidance",
-    "version": "1.0.3",
-    "skillVersion": "2026_11_26-0b45137d",
+    "version": "1.0.4",
+    "skillVersion": "2026_12_03-43a3eefc",
     "url": "https://github.com/GoogleChrome/modern-web-guidance"
   },
   "generated": {
-    "guides": 214,
+    "guides": 215,
     "categories": 17
   },
   "guides": [
@@ -991,13 +991,6 @@
       "summary": "Show a live preview of a button's effect when a user signals interest (e.g. hovering, focusing, or long-pressing) but before they commit to clicking."
     },
     {
-      "id": "interest-triggered-tooltips",
-      "category": "ui-behaviors",
-      "path": "ui-behaviors/interest-triggered-tooltips.md",
-      "title": "Show a tooltip when hovering",
-      "summary": "Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click."
-    },
-    {
       "id": "light-dismiss-a-dialog",
       "category": "ui-behaviors",
       "path": "ui-behaviors/light-dismiss-a-dialog.md",
@@ -1278,6 +1271,13 @@
       "summary": "Highlight the currently visible section of a page in a navigation menu"
     },
     {
+      "id": "skeleton",
+      "category": "ui-components",
+      "path": "ui-components/skeleton.md",
+      "title": "Skeleton loading pattern",
+      "summary": "Build skeleton placeholders from existing semantic content using one loading hook and border-shape, so loading states reserve space and reduce layout shifts."
+    },
+    {
       "id": "spinner",
       "category": "ui-components",
       "path": "ui-components/spinner.md",
@@ -1304,6 +1304,13 @@
       "path": "ui-components/toolbar.md",
       "title": "Build a toolbar",
       "summary": "Build a toolbar component that displays a set of controls for performing actions."
+    },
+    {
+      "id": "tooltip",
+      "category": "ui-components",
+      "path": "ui-components/tooltip.md",
+      "title": "Show a tooltip when hovering",
+      "summary": "Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click."
     },
     {
       "id": "content-first-noise-reduction",

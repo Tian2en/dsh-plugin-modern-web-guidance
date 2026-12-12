@@ -6,12 +6,12 @@
 
 | 项 | 值 |
 | --- | --- |
-| 包名 / 版本 | `@dsh/plugin-modern-web-guidance` / `1.0.0` |
+| 包名 / 版本 | `@dsh/plugin-modern-web-guidance` / `1.1.0` |
 | 技能 | 2 个：`modern-web-guidance`、`chrome-extensions` |
-| 指南 | 214 篇，17 个学科 |
+| 指南 | 215 篇，17 个学科 |
 | 检索方式 | 本地 `skills/modern-web-guidance/references/CATALOG.md` 关键词检索，按需读 1–2 篇 |
 | 联网与依赖 | 完全离线；无运行时依赖，无 `npx` 调用 |
-| 引擎要求 | `engines.dsh: ^0.2.3-alpha.2`、`engines.node: >=18` |
+| 引擎要求 | `engines.dsh: ^0.3.0-rc.1`、`engines.node: >=18` |
 | 许可 | Apache-2.0（见 `LICENSE` 与 `NOTICE`） |
 
 ## 它解决什么问题
@@ -30,13 +30,13 @@ Web 平台 API 的演进速度快过模型训练数据，默认答案容易落�
 | 位置 | 内容 |
 | --- | --- |
 | `skills/modern-web-guidance/SKILL.md` | 工作流：检索目录 → 读 1 篇用例指南 + 1 篇学科级指南 → 实现后核验；浏览器支持策略与框架/SSR 适配要点 |
-| `skills/modern-web-guidance/references/` | 214 篇指南，按 17 个学科分目录；另有下方三个索引/参考文件 |
+| `skills/modern-web-guidance/references/` | 215 篇指南，按 17 个学科分目录；另有下方三个索引/参考文件 |
 | `skills/modern-web-guidance/references/CATALOG.md` | 检索目录：每条一行 `id — 摘要`，顶部是按学科的篇数表 |
 | `skills/modern-web-guidance/references/catalog.json` | 同一份目录的机器可读版本：`source` 元数据、`generated` 计数、`guides[]`（`id` / `category` / `path` / `title` / `summary`） |
 | `skills/modern-web-guidance/references/legacy-audit.md` | 遗留写法审计流程与可 grep 的起点表（扫描 → 逐条对照指南核验 → 报告 → 改造 → 复扫） |
 | `skills/chrome-extensions/` | Manifest V3 扩展开发与 Chrome Web Store 上架：`skills/chrome-extensions/SKILL.md` 加 23 篇参考 |
 
-`CATALOG.md` 与 `catalog.json` 的 214 条摘要中，209 条取自上游 README 的用例描述，5 条取自指南首段（`accessibility`、`prompt-api`、`forms`、`html`、`performance`）。
+`CATALOG.md` 与 `catalog.json` 的 215 条摘要中，210 条取自上游 README 的用例描述，5 条取自指南首段（`accessibility`、`prompt-api`、`forms`、`html`、`performance`）。
 
 ## 安装与启用
 
@@ -80,7 +80,7 @@ Web 平台 API 的演进速度快过模型训练数据，默认答案容易落�
 | 上游做法 | 本插件做法 | 原因 |
 | --- | --- | --- |
 | `npx modern-web-guidance search` / `retrieve` 调 CLI | 本地 `skills/modern-web-guidance/references/CATALOG.md` 检索 + 按需读文件 | 离线可用、不依赖 npm 网络、不需要放行 `npx` 权限 |
-| 219 处 `(via npx -y modern-web-guidance@latest retrieve "<id>")` 交叉引用 | 全部改写为指向本地指南文件的相对链接（`scripts/build-corpus.mjs` 完成，0 处残留 CLI 调用） | 链接可直接打开，不会因为 CLI 不可用而断掉 |
+| 221 处 `(via npx -y modern-web-guidance@latest retrieve "<id>")` 交叉引用 | 全部改写为指向本地指南文件的相对链接（`scripts/build-corpus.mjs` 完成，0 处残留 CLI 调用） | 链接可直接打开，不会因为 CLI 不可用而断掉 |
 | 上游 README 的 209 条用例描述与各篇首段 | 合并生成 `skills/modern-web-guidance/references/CATALOG.md` 与 `catalog.json`，每行一句摘要 | grep 命中后就能判断该不该读 |
 | `legacy-scan` CLI（确定性扫描器，只在未开源的 src 仓库） | `skills/modern-web-guidance/references/legacy-audit.md` 的适配版审计流程 | 上游扫描器没有随包发布；这里给出以指南 DON'T 条目为依据的 grep 起点表，并声明其非穷尽 |
 | 无系统提示注入 | 识别网页项目后注入一句提示，可用配置关掉 | 让技能在正确时机被想起，同时不打扰非 Web 会话 |
@@ -119,7 +119,7 @@ dsh-plugin-modern-web-guidance/
 │           ├── CATALOG.md
 │           ├── catalog.json
 │           ├── legacy-audit.md
-│           └── <17 个学科目录>/   # 214 篇指南
+│           └── <17 个学科目录>/   # 215 篇指南
 └── tests/                  # 4 个测试文件
 ```
 
@@ -128,7 +128,7 @@ dsh-plugin-modern-web-guidance/
 | 命令 | 作用 |
 | --- | --- |
 | `pnpm test`（等价 `node --test tests/`） | 运行 `tests/` 下的 4 个测试文件，共 48 个用例 |
-| `node scripts/validate.js`（`pnpm validate`） | 结构校验：manifest / patch / icon / locale、SKILL frontmatter、语料与 CATALOG 一致性（214 篇、无重复 id、无 `npx`、无断链）、文档存在性 |
+| `node scripts/validate.js`（`pnpm validate`） | 结构校验：manifest / patch / icon / locale、SKILL frontmatter、语料与 CATALOG 一致性（215 篇、无重复 id、无 `npx`、无断链）、文档存在性 |
 | `node scripts/build-corpus.mjs --source <上游 skills/modern-web-guidance>` | 从上游重建 `skills/modern-web-guidance/references/`；`--dry-run` 只统计不写入，`--out` 改输出目录 |
 | `pnpm build:corpus` | 用脚本内置的默认 `--source` 重建，便于本地固定流程 |
 
@@ -136,7 +136,7 @@ dsh-plugin-modern-web-guidance/
 
 ## 来源与许可
 
-指南语料来自 [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)（Apache-2.0，版本 `1.0.3`，skill 版本 `2026_11_26-0b45137d`，记录在 `skills/modern-web-guidance/references/catalog.json` 的 `source` 字段）。本插件只做搬运与 DSH 适配，归属声明见 `NOTICE`，许可全文见 `LICENSE`。内容的增补与勘误请提交到上游发布仓库 `GoogleChrome/modern-web-guidance-src`。
+指南语料来自 [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)（Apache-2.0，版本 `1.0.4`，skill 版本 `2026_12_03-43a3eefc`，记录在 `skills/modern-web-guidance/references/catalog.json` 的 `source` 字段）。本插件只做搬运与 DSH 适配，归属声明见 `NOTICE`，许可全文见 `LICENSE`。内容的增补与勘误请提交到上游发布仓库 `GoogleChrome/modern-web-guidance-src`。
 
 ## 已知限制
 

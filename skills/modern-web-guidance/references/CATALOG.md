@@ -2,17 +2,17 @@
 
 **Read this file first:** grep it for the capability you need (e.g. `grep -i "dialog" CATALOG.md`), then read only the guide(s) it points to at `references/<category>/<id>.md`. Do not load the whole corpus.
 
-Source: GoogleChrome/modern-web-guidance `1.0.3` (skill `2026_11_26-0b45137d`) — https://github.com/GoogleChrome/modern-web-guidance
-Corpus: 214 guides across 17 categories. Regenerate with `node scripts/build-corpus.mjs`.
+Source: GoogleChrome/modern-web-guidance `1.0.4` (skill `2026_12_03-43a3eefc`) — https://github.com/GoogleChrome/modern-web-guidance
+Corpus: 215 guides across 17 categories. Regenerate with `node scripts/build-corpus.mjs`.
 
 | Category | Guides | Category | Guides | Category | Guides |
 | --- | --: | --- | --: | --- | --: |
-| `accessibility` | 4 | `performance` | 29 | `ui-components` | 23 |
+| `accessibility` | 4 | `performance` | 29 | `ui-components` | 25 |
 | `built-in-ai` | 5 | `privacy` | 1 | `user-experience` | 3 |
 | `css` | 18 | `pwa` | 2 | `visual-design` | 22 |
 | `forms` | 19 | `security` | 17 | `wasm` | 1 |
 | `html` | 8 | `ui-atoms` | 13 | `webmcp` | 3 |
-| `js` | 6 | `ui-behaviors` | 40 |  |  |
+| `js` | 6 | `ui-behaviors` | 39 |  |  |
 
 ---
 
@@ -191,7 +191,6 @@ Corpus: 214 guides across 17 categories. Regenerate with `node scripts/build-cor
 - `highlight-text-ranges` — Highlight arbitrary text ranges on a page such as search results, spelling errors, or collaborative editing cursors.
 - `interactive-content-reveal` — Create interactive reveal effects, such as a spotlight that follows the user's pointer to uncover details within an image or UI section.
 - `interest-triggered-action-previews` — Show a live preview of a button's effect when a user signals interest (e.g. hovering, focusing, or long-pressing) but before they commit to clicking.
-- `interest-triggered-tooltips` — Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.
 - `light-dismiss-a-dialog` — Create a modal dialog that can be closed via light dismiss (i.e. clicking or tapping outside of the dialog)
 - `motion` — Animate UI with CSS transitions, animations, scroll-driven animations, and view transitions while keeping motion on the compositor and respecting reduced-motion preferences.
 - `move-dom-element-without-losing-state` — Move or reparent a DOM element without losing important element state, such as interactivity states (:focus/:active), &lt;iframe&gt; loading state, animation/transition state, etc
@@ -235,10 +234,12 @@ Corpus: 214 guides across 17 categories. Regenerate with `node scripts/build-cor
 - `progress` — Build a styled progress bar that communicates completion of a task or process, in both determinate and indeterminate states.
 - `progress-ring` — Build a progress ring component that visually represents the completion status of a task or process, with support for content in the center and brand-consistent styling.
 - `scrollspy` — Highlight the currently visible section of a page in a navigation menu
+- `skeleton` — Build skeleton placeholders from existing semantic content using one loading hook and border-shape, so loading states reserve space and reduce layout shifts.
 - `spinner` — Build a loading spinner that communicates busy state to all users, respects reduced-motion preferences, and animates efficiently.
 - `stack-drill-down` — Build full-screen hierarchical navigation that lets users drill down into nested views and swipe or navigate back to return, with browser history kept in sync.
 - `tabs` — Build a responsive tabbed interface with good UX when not all tabs fit on screen.
 - `toolbar` — Build a toolbar component that displays a set of controls for performing actions.
+- `tooltip` — Show a tooltip or supplemental information when a user hovers over, focuses on, or long-presses an interactive element, without requiring a click.
 
 ## user-experience
 

@@ -20,7 +20,7 @@ const DEFAULT_PROMPT_ORDER = 220;
 const SKILL_HINT = 'Modern web skill: load modern-web-guidance before writing HTML, CSS, or client-side JS, and choose guides from its catalog first.';
 const SEARCH_FIRST_CLAUSE = ' Web platform APIs move fast and model training data skews legacy: search references/CATALOG.md, read the matching guide, then check the result against it.';
 
-const FALLBACK_DESCRIPTION = 'Modern web platform guidance for HTML, CSS, and client-side JavaScript: 214 curated guides with DO/DON\'T rules, Baseline browser-support notes, and fallback strategy. Load before writing, changing, reviewing, or modernizing web UI code.';
+const FALLBACK_DESCRIPTION = 'Modern web platform guidance for HTML, CSS, and client-side JavaScript: 215 curated guides with DO/DON\'T rules, Baseline browser-support notes, and fallback strategy. Load before writing, changing, reviewing, or modernizing web UI code.';
 const CHROME_FALLBACK_DESCRIPTION = 'Build and publish Manifest V3 Chrome extensions: architecture, permissions, content scripts, service workers, messaging, and Chrome Web Store review readiness.';
 
 // Detection state. Prompt assembly calls detectWebProject on every model step
