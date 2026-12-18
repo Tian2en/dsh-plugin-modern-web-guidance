@@ -2,15 +2,15 @@
 
 **Read this file first:** grep it for the capability you need (e.g. `grep -i "dialog" CATALOG.md`), then read only the guide(s) it points to at `references/<category>/<id>.md`. Do not load the whole corpus.
 
-Source: GoogleChrome/modern-web-guidance `1.0.4` (skill `2026_12_03-43a3eefc`) — https://github.com/GoogleChrome/modern-web-guidance
-Corpus: 215 guides across 17 categories. Regenerate with `node scripts/build-corpus.mjs`.
+Source: GoogleChrome/modern-web-guidance `1.0.5` (skill `2026_12_03-43a3eefc`) — https://github.com/GoogleChrome/modern-web-guidance
+Corpus: 217 guides across 17 categories. Regenerate with `node scripts/build-corpus.mjs`.
 
 | Category | Guides | Category | Guides | Category | Guides |
 | --- | --: | --- | --: | --- | --: |
 | `accessibility` | 4 | `performance` | 29 | `ui-components` | 25 |
 | `built-in-ai` | 5 | `privacy` | 1 | `user-experience` | 3 |
-| `css` | 18 | `pwa` | 2 | `visual-design` | 22 |
-| `forms` | 19 | `security` | 17 | `wasm` | 1 |
+| `css` | 18 | `pwa` | 2 | `visual-design` | 23 |
+| `forms` | 20 | `security` | 17 | `wasm` | 1 |
 | `html` | 8 | `ui-atoms` | 13 | `webmcp` | 3 |
 | `js` | 6 | `ui-behaviors` | 39 |  |  |
 
@@ -66,6 +66,7 @@ Corpus: 215 guides across 17 categories. Regenerate with `node scripts/build-cor
 - `form-fields-automatically-fit-contents` — Allow form fields to grow and shrink to fit the user input, e.g. as the user types or selects a different option. Apply maximum and minimum size limits to create dynamic and responsive form fields…
 - `forms` — DO use the <form> element to wrap interactive controls for data collection.
 - `ime-safe-enter-submit` — Implement Enter-to-submit in textareas and single-line inputs (chat, search, inline rename) safely for IME (Input Method Editor) users to prevent submitting incomplete text.
+- `rating` — Build a rating component that allows users to provide feedback on a scale (e.g., 1 to 5 stars), with support for half ratings.
 - `required-field-feedback` — Provide error message for required form fields that were skipped or left empty only after user interaction, to avoid preemptive errors and ensure feedback is timely and contextually relevant to the…
 - `rich-media-picker` — Create a custom select component whose options can contain complex HTML formatting (e.g. images, icons, and other rich formatting) rather than just plain text.
 - `select-menu-interaction` — Validate that a non-default option has been chosen in a select menu only after the user has interacted with the control.
@@ -258,6 +259,7 @@ Corpus: 215 guides across 17 categories. Regenerate with `node scripts/build-cor
 - `custom-text-decorations` — Add text decorations such as underlines, overlines, strikethroughs, or entirely custom shapes, with reveal animations, custom offsets and end insets, and flexible ink skipping.
 - `customize-scrollbar-color-and-thickness` — Customize the color or thickness of a scrollbar
 - `dark-mode` — Implement dark mode support in a way that respects the user's light/dark theme preference and adapts browser UI (e.g. scrollbars, form controls, etc)
+- `element-shape` — Give elements non-rectangular shapes such as triangles, circles, ellipses, polygons, and more, in a way that follows borders, shadows, and hit-testing.
 - `equal-width-text-lines` — Make every line of a multi-line heading or lockup span the same width, as in poster-style or stacked-headline typography. Unlike justified text, the text itself is sized to the width rather than the…
 - `export-html-media-from-canvas` — Capture and export dynamic HTML content as images or video frames from within canvas.
 - `expose-canvas-content-to-browser-features` — Expose content rendered in a canvas to browser features like assistive technologies, translation, or reading mode.

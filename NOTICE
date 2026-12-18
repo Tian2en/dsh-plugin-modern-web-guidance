@@ -5,7 +5,7 @@ This plugin packages the Modern Web Guidance skill corpus published by the
 GoogleChrome/modern-web-guidance project for use inside DeepSeek Harness.
 
 Upstream project: https://github.com/GoogleChrome/modern-web-guidance
-Upstream version packaged: 1.0.4 (skill version 2026_12_03-43a3eefc)
+Upstream version packaged: 1.0.5 (skill version 2026_12_03-43a3eefc)
 Upstream license: Apache License 2.0 (see LICENSE)
 
 Stewardship of the guide content belongs to the upstream project (Chrome, Edge,

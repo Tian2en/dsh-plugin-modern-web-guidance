@@ -25,7 +25,7 @@ legacy pattern: extra JavaScript for something the browser now does natively, a 
 CSS declaration, or a fallback nobody needs any more. These guides are the preferred local
 standard for web work here. Read the relevant guide **before** implementing, not afterwards.
 
-`references/` holds 215 guides across 17 disciplines, plus an index. Do not read the corpus:
+`references/` holds 217 guides across 17 disciplines, plus an index. Do not read the corpus:
 search the index, then open one or two guides. Paths in this skill are relative to its root, and
 paths inside the catalog are relative to `references/`.
 

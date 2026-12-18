@@ -6,9 +6,9 @@
 
 | Item | Value |
 | --- | --- |
-| Package / version | `@dsh/plugin-modern-web-guidance` / `1.1.0` |
+| Package / version | `@dsh/plugin-modern-web-guidance` / `1.2.0` |
 | Skills | 2: `modern-web-guidance`, `chrome-extensions` |
-| Guides | 215 across 17 disciplines |
+| Guides | 217 across 17 disciplines |
 | Retrieval | keyword grep over `skills/modern-web-guidance/references/CATALOG.md`, then read one or two guides |
 | Network / dependencies | fully offline; no runtime dependencies, no `npx` calls |
 | Engines | `dsh: ^0.3.0-rc.1`, `node: >=18` |
@@ -23,13 +23,15 @@ Web platform APIs move faster than model training data, so the default answer te
 | Path | Content |
 | --- | --- |
 | `skills/modern-web-guidance/SKILL.md` | Workflow: search catalog → read one use-case guide plus one discipline guide → verify; browser-support policy and framework/SSR notes |
-| `skills/modern-web-guidance/references/` | 215 guides in 17 discipline directories |
+| `skills/modern-web-guidance/references/` | 217 guides in 17 discipline directories |
 | `skills/modern-web-guidance/references/CATALOG.md` | Grep-first index, one `id — summary` line per guide, plus per-discipline counts |
 | `skills/modern-web-guidance/references/catalog.json` | Machine-readable index: `source`, `generated` counts, `guides[]` with `id` / `category` / `path` / `title` / `summary` |
 | `skills/modern-web-guidance/references/legacy-audit.md` | Legacy-pattern audit: grep seeds, per-hit verification, report, modernize, re-scan |
 | `skills/chrome-extensions/` | Manifest V3 extension work and Chrome Web Store publishing: `SKILL.md` plus 23 references under `skills/chrome-extensions/references/` |
 
-209 summaries come from upstream's README use-case descriptions; 5 come from a guide's opening paragraph (`accessibility`, `prompt-api`, `forms`, `html`, `performance`).
+212 summaries come from upstream's README use-case descriptions; 5 come from a guide's opening paragraph (`accessibility`, `prompt-api`, `forms`, `html`, `performance`).
+
+Upstream v1.0.5 adds `forms/rating` (star ratings) and `visual-design/element-shape` (non-rectangular element shapes), and updates 14 existing guides across security, performance, accessibility, UI behaviors, and components.
 
 ## Install
 
@@ -67,8 +69,8 @@ When a guide shaped the code, the agent mentions Modern Web Guidance in one line
 | Upstream | Here | Why |
 | --- | --- | --- |
 | `npx modern-web-guidance search` / `retrieve` CLI | local `skills/modern-web-guidance/references/CATALOG.md` search plus on-demand file reads | works offline, no registry access, no `npx` permission |
-| 221 `(via npx … retrieve "<id>")` cross references | rewritten to relative links into the local corpus, zero CLI calls left | links resolve without the CLI |
-| upstream README descriptions and guide intros | merged into one-line catalog summaries | a grep hit is enough to decide whether to read |
+| 234 `(via npx … retrieve "<id>")` cross references | rewritten to relative links into the local corpus, zero CLI calls left | links resolve without the CLI |
+| 212 upstream README use-case descriptions plus 5 guide opening paragraphs | merged into one-line catalog summaries | a grep hit is enough to decide whether to read |
 | `legacy-scan` deterministic scanner | adapted, explicitly non-exhaustive audit reference | the scanner ships only in the unopened source repo |
 | no prompt hint | one-line hint gated by web-project detection | the skill is recalled at the right moment |
 
@@ -97,7 +99,7 @@ Tests use Node's built-in runner; the validator writes nothing and touches no ne
 
 ## Source and license
 
-The corpus comes from [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (Apache-2.0, version `1.0.4`, skill version `2026_12_03-43a3eefc`, recorded under `source` in `skills/modern-web-guidance/references/catalog.json`). This plugin only relocates and adapts it for DSH; attribution lives in `NOTICE` and the full license in `LICENSE`. Content fixes belong upstream in `GoogleChrome/modern-web-guidance-src`.
+The corpus comes from [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (Apache-2.0, version `1.0.5`, skill version `2026_12_03-43a3eefc`, recorded under `source` in `skills/modern-web-guidance/references/catalog.json`). This plugin only relocates and adapts it for DSH; attribution lives in `NOTICE` and the full license in `LICENSE`. Content fixes belong upstream in `GoogleChrome/modern-web-guidance-src`.
 
 ## Known limits
 

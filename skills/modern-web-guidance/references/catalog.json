@@ -1,12 +1,12 @@
 {
   "source": {
     "name": "modern-web-guidance",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "skillVersion": "2026_12_03-43a3eefc",
     "url": "https://github.com/GoogleChrome/modern-web-guidance"
   },
   "generated": {
-    "guides": 215,
+    "guides": 217,
     "categories": 17
   },
   "guides": [
@@ -282,6 +282,13 @@
       "path": "forms/ime-safe-enter-submit.md",
       "title": "IME-safe enter-to-submit",
       "summary": "Implement Enter-to-submit in textareas and single-line inputs (chat, search, inline rename) safely for IME (Input Method Editor) users to prevent submitting incomplete text."
+    },
+    {
+      "id": "rating",
+      "category": "forms",
+      "path": "forms/rating.md",
+      "title": "Star rating",
+      "summary": "Build a rating component that allows users to provide feedback on a scale (e.g., 1 to 5 stars), with support for half ratings."
     },
     {
       "id": "required-field-feedback",
@@ -1395,6 +1402,13 @@
       "path": "visual-design/dark-mode.md",
       "title": "Dark mode",
       "summary": "Implement dark mode support in a way that respects the user's light/dark theme preference and adapts browser UI (e.g. scrollbars, form controls, etc)"
+    },
+    {
+      "id": "element-shape",
+      "category": "visual-design",
+      "path": "visual-design/element-shape.md",
+      "title": "Non-rectangular element shapes",
+      "summary": "Give elements non-rectangular shapes such as triangles, circles, ellipses, polygons, and more, in a way that follows borders, shadows, and hit-testing."
     },
     {
       "id": "equal-width-text-lines",

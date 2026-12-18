@@ -3,7 +3,7 @@
  * build-corpus.mjs
  *
  * Rebuilds the Modern Web Guidance reference corpus for this DSH plugin:
- *   <out>/<category>/<id>.md   (215 guides, one directory per discipline)
+ *   <out>/<category>/<id>.md   (217 guides, one directory per discipline)
  *   <out>/CATALOG.md           (grep-first index: id -> one-line summary)
  *   <out>/catalog.json         (machine readable index)
  *
@@ -36,14 +36,14 @@ const PLUGIN_ROOT = path.resolve(HERE, '..');
 
 const DEFAULT_SOURCE = path.resolve(
   PLUGIN_ROOT,
-  '../temp/mwg/modern-web-guidance-main/skills/modern-web-guidance'
+  '../temp/mwg-upstream-v1.0.5/modern-web-guidance-1.0.5/skills/modern-web-guidance'
 );
 const DEFAULT_OUT = path.join(PLUGIN_ROOT, 'skills/modern-web-guidance/references');
 
 /** Used only if the upstream metadata files cannot be read. */
 const FALLBACK_META = {
   name: 'modern-web-guidance',
-  version: '1.0.4',
+  version: '1.0.5',
   skillVersion: '2026_12_03-43a3eefc',
   url: 'https://github.com/GoogleChrome/modern-web-guidance',
 };
