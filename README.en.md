@@ -6,12 +6,12 @@
 
 | Item | Value |
 | --- | --- |
-| Package / version | `@dsh/plugin-modern-web-guidance` / `1.2.0` |
+| Package / version | `@dsh/plugin-modern-web-guidance` / `1.3.0` |
 | Skills | 2: `modern-web-guidance`, `chrome-extensions` |
 | Guides | 217 across 17 disciplines |
 | Retrieval | keyword grep over `skills/modern-web-guidance/references/CATALOG.md`, then read one or two guides |
 | Network / dependencies | fully offline; no runtime dependencies, no `npx` calls |
-| Engines | `dsh: ^0.3.0-rc.1`, `node: >=18` |
+| Engines | `dsh: ^0.4.0-alpha.1`, `node: >=18` |
 | License | Apache-2.0 (`LICENSE`, `NOTICE`) |
 
 ## Problem it addresses

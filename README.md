@@ -6,12 +6,12 @@
 
 | 项 | 值 |
 | --- | --- |
-| 包名 / 版本 | `@dsh/plugin-modern-web-guidance` / `1.2.0` |
+| 包名 / 版本 | `@dsh/plugin-modern-web-guidance` / `1.3.0` |
 | 技能 | 2 个：`modern-web-guidance`、`chrome-extensions` |
 | 指南 | 217 篇，17 个学科 |
 | 检索方式 | 本地 `skills/modern-web-guidance/references/CATALOG.md` 关键词检索，按需读 1–2 篇 |
 | 联网与依赖 | 完全离线；无运行时依赖，无 `npx` 调用 |
-| 引擎要求 | `engines.dsh: ^0.3.0-rc.1`、`engines.node: >=18` |
+| 引擎要求 | `engines.dsh: ^0.4.0-alpha.1`、`engines.node: >=18` |
 | 许可 | Apache-2.0（见 `LICENSE` 与 `NOTICE`） |
 
 ## 它解决什么问题

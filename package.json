@@ -1,6 +1,6 @@
 {
   "name": "@dsh/plugin-modern-web-guidance",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Modern web platform guidance for DeepSeek Harness: an offline, progressively disclosed skill bundle of 217 expert-curated HTML/CSS/JS guides, with a local retrieval catalog, a web-project guardrail hint, and a legacy-pattern audit reference.",
   "main": "dsh/index.js",
   "keywords": [
@@ -60,7 +60,7 @@
     }
   },
   "engines": {
-    "dsh": "^0.3.0-rc.1",
+    "dsh": "^0.4.0-alpha.1",
     "node": ">=18"
   }
 }

@@ -7,6 +7,7 @@ const os = require('node:os');
 const path = require('node:path');
 
 const plugin = require('../dsh/index.js');
+const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'package.json'), 'utf8'));
 
 /** Build a context that records what the plugin registers. */
 function mockContext(options = {}) {
@@ -63,6 +64,12 @@ test('exposes the Cordis plugin surface', () => {
   assert.equal(typeof plugin.detectWebProject, 'function');
   // A Config schema is optional: it disappears when no schema library resolves.
   assert.ok(plugin.Config === undefined || typeof plugin.Config === 'function');
+});
+
+test('manifest targets DSH 0.4.0-alpha.1 without runtime dependencies', () => {
+  assert.equal(manifest.engines.dsh, '^0.4.0-alpha.1');
+  assert.equal(manifest.dependencies, undefined);
+  assert.equal(manifest.peerDependencies, undefined);
 });
 
 test('registers both bundled skills with metadata from SKILL.md', () => {

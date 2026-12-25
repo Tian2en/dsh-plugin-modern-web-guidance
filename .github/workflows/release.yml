@@ -1,0 +1,90 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing tag to (re)publish
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Resolve the tag being released
+        id: tag
+        run: |
+          if [ -n "${{ inputs.tag }}" ]; then
+            echo "name=${{ inputs.tag }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "name=${GITHUB_REF_NAME}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify the manifest version matches the tag
+        run: |
+          tag="${{ steps.tag.outputs.name }}"
+          version="$(node -p "require('./package.json').version")"
+          if [ "v${version}" != "$tag" ]; then
+            echo "package.json version ${version} does not match tag ${tag}" >&2
+            exit 1
+          fi
+
+      - name: Validate manifest, corpus and resources
+        run: node scripts/validate.js
+
+      - name: Install the DSH 0.4.0-alpha.1 host packages the tests exercise
+        run: npm install --no-save --no-package-lock @deepseek-ai/cordis@4.2.2-alpha.3 @deepseek-ai/schemastery@3.20.2-alpha.3
+
+      - name: Run the test suite against the real host modules
+        env:
+          DSH_REQUIRE_REAL_CORDIS: '1'
+        run: node --test tests/
+
+      - name: Pack the bundle
+        run: npm pack
+
+      - name: Publish the GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.tag.outputs.name }}
+        run: |
+          shopt -s nullglob
+          assets=(./*.tgz)
+          if [ ${#assets[@]} -eq 0 ]; then
+            echo "npm pack produced no tarball" >&2
+            exit 1
+          fi
+          notes=".github/release-notes/${TAG}.md"
+          if [ -f "$notes" ]; then
+            notes_args=(--notes-file "$notes")
+          else
+            notes_args=()
+          fi
+          title="${TAG} — 现代 Web 实践指南"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${assets[@]}" --clobber
+            gh release edit "$TAG" --title "$title" "${notes_args[@]}"
+          else
+            if [ ${#notes_args[@]} -eq 0 ]; then
+              notes_args=(--generate-notes)
+            fi
+            gh release create "$TAG" "${assets[@]}" \
+              --title "$title" \
+              --verify-tag \
+              "${notes_args[@]}"
+          fi

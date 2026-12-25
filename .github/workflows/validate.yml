@@ -1,0 +1,47 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate manifest, corpus and resources
+        run: node scripts/validate.js
+
+      - name: Run the test suite
+        run: node --test tests/
+
+      - name: Check package contents
+        run: npm pack --dry-run
+
+  host-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Install the DSH 0.4.0-alpha.1 host packages the tests exercise
+        run: npm install --no-save --no-package-lock @deepseek-ai/cordis@4.2.2-alpha.3 @deepseek-ai/schemastery@3.20.2-alpha.3
+
+      - name: Run the full suite against the real host modules
+        env:
+          DSH_REQUIRE_REAL_CORDIS: '1'
+        run: node --test tests/
