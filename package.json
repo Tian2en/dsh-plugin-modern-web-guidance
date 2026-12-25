@@ -50,7 +50,7 @@
     "tests"
   ],
   "scripts": {
-    "test": "node --test tests/",
+    "test": "node --test tests/detect-web.test.js tests/frontmatter.test.js tests/plugin.test.js tests/skill-corpus.test.js tests/cordis-load.test.js",
     "validate": "node scripts/validate.js",
     "build:corpus": "node scripts/build-corpus.mjs"
   },

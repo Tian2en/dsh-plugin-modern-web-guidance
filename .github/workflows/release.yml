@@ -53,7 +53,7 @@ jobs:
       - name: Run the test suite against the real host modules
         env:
           DSH_REQUIRE_REAL_CORDIS: '1'
-        run: node --test tests/
+        run: npm test
 
       - name: Pack the bundle
         run: npm pack

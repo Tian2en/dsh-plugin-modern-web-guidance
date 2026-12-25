@@ -22,7 +22,7 @@ jobs:
         run: node scripts/validate.js
 
       - name: Run the test suite
-        run: node --test tests/
+        run: npm test
 
       - name: Check package contents
         run: npm pack --dry-run
@@ -44,4 +44,4 @@ jobs:
       - name: Run the full suite against the real host modules
         env:
           DSH_REQUIRE_REAL_CORDIS: '1'
-        run: node --test tests/
+        run: npm test
